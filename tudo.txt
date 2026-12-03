@@ -1,0 +1,2 @@
+/etc/passwd
+ls: não foi possível acessar '/arquivo_que_nao_existe': Arquivo ou diretório inexistente
